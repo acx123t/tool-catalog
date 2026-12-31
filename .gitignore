@@ -1,0 +1,20 @@
+# Public tree is allowlisted. Add new public files deliberately.
+*
+!.gitignore
+!README.md
+!README.zh-CN.md
+!tests/
+!tests/test_catalog.py
+!tool-catalog/
+!tool-catalog/SKILL.md
+!tool-catalog/agents/
+!tool-catalog/agents/openai.yaml
+!tool-catalog/references/
+!tool-catalog/references/maintenance.md
+!tool-catalog/scripts/
+!tool-catalog/scripts/catalog.py
+!tool-catalog/scripts/registry.py
+
+!tool-catalog/scripts/adaptive.py
+!tool-catalog/references/adaptive.md
+!tests/test_adaptive.py
