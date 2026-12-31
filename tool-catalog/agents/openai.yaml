@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨项目工具目录"
+  short_description: "从项目建立个人工具目录，按需求检索，根据实际结果调整分类和排序并可回退"
+  default_prompt: "用 $tool-catalog 按当前需求检索已有能力，列出合适的入口、条件和验证状态。"
